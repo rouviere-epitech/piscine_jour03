@@ -7,14 +7,16 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-void my_putchar(char c);
+char n = 'N';
+char p = 'P';
+void my_putchar(char c); 
 
-int my_isneg(void)
+int my_isneg(int n)
 {
-    int compteur;
-
-    for (compteur = 97; compteur < 123; compteur = compteur + 1)
-        my_putchar(compteur);
-    my_putchar('\n');
-    return 0;
+    if (n >= 0)
+        printf(n);
+    else
+        printf(p);
+    printf('\n');
+    return (0);
 }

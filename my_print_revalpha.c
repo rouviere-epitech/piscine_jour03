@@ -1,6 +1,6 @@
 /*
 ** EPITECH PROJECT, 2025
-** my_print_alpha.c
+** my_print_revalpha.c
 ** File description:
 ** Beginning with z, displays the lowercase alphabet in descending order,
 ** on a single line.
@@ -9,7 +9,7 @@
 #include <unistd.h>
 void my_putchar(char c);
 
-int my_print_alpha(void)
+int my_print_revalpha(void)
 {
     int compteur;
 
