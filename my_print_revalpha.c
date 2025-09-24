@@ -5,7 +5,6 @@
 ** Beginning with z, displays the lowercase alphabet in descending order,
 ** on a single line.
 */
-#include <stdio.h>
 #include <unistd.h>
 void my_putchar(char c);
 

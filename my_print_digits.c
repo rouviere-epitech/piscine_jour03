@@ -5,7 +5,6 @@
 ** Beginning with a, displays the digits in ascending order,
 ** on a single line.
 */
-#include <stdio.h>
 #include <unistd.h>
 void my_putchar(char c);
 
