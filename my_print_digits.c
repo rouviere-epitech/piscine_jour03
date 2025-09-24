@@ -13,7 +13,7 @@ int my_print_alpha(void)
 {
     int compteur;
 
-    for (compteur = 30; compteur < 39; compteur = compteur + 1)
+    for (compteur = 30; compteur < 40; compteur = compteur + 1)
         my_putchar(compteur);
     my_putchar('\n');
     return 0;
