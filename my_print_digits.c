@@ -9,11 +9,11 @@
 #include <unistd.h>
 void my_putchar(char c);
 
-int my_print_alpha(void)
+int my_print_digits(void)
 {
     int compteur;
 
-    for (compteur = 30; compteur < 40; compteur = compteur + 1)
+    for (compteur = 48; compteur < 58; compteur = compteur + 1)
         my_putchar(compteur);
     my_putchar('\n');
     return 0;
