@@ -7,10 +7,7 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-void my_putchar(char c)
-{
-    write(1, &c, 1);
-}
+void my_putchar(char c);
 
 int my_print_alpha(void)
 {
@@ -20,9 +17,4 @@ int my_print_alpha(void)
         my_putchar(compteur);
     my_putchar('\n');
     return 0;
-}
-
-int main(void)
-{
-    my_print_alpha();
 }
