@@ -7,16 +7,13 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-char n = 'N';
-char p = 'P';
-void my_putchar(char c); 
-
+void my_putchar(char c);
 int my_isneg(int n)
 {
     if (n >= 0)
-        printf(n);
+        my_putchar(80);
     else
-        printf(p);
-    printf('\n');
+        my_putchar(78);
+    my_putchar('\n');
     return (0);
 }
