@@ -6,12 +6,12 @@
 ** digits numbers.
 */
 #include <unistd.h>
-// void my_putchar(char c);
+void my_putchar(char c);
 
-void my_putchar(char c)
-{
-    write(1, &c, 1);
-}
+//void my_putchar(char c)
+//{
+   // write(1, &c, 1);
+//}
 
 int test(int c, int d, int u)
 {
@@ -46,7 +46,7 @@ int my_print_comb(void)
     return 0;
 }
 
-int main(void)
-{
-    my_print_comb();
-}
+//int main(void)
+//{
+    //my_print_comb();
+//}
