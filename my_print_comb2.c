@@ -6,12 +6,12 @@
 ** digits numbers.
 */
 #include <unistd.h>
-//void my_putchar(char c);
+void my_putchar(char c);
 
-void my_putchar(char c)
-{
-    write(1, &c, 1);
-}
+//void my_putchar(char c)
+//{
+  //  write(1, &c, 1);
+//}
 
 int fonction_2(int a, int b, int c, int d)
 {
@@ -50,7 +50,7 @@ int my_print_comb2(void)
     return 0;
 }
 
-int main(void)
-{
-    my_print_comb2();
-}
+//int main(void)
+//{
+  //  my_print_comb2();
+//}
