@@ -11,9 +11,8 @@ void my_putchar(char c);
 int my_print_alpha(void)
 {
     int compteur;
-
     for (compteur = 97; compteur < 123; compteur = compteur + 1)
         my_putchar(compteur);
     my_putchar('\n');
-    return (0);
+    return 0;
 }
