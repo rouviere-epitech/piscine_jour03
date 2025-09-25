@@ -10,7 +10,7 @@ void my_putchar(char c);
 
 //void my_putchar(char c)
 //{
-   // write(1, &c, 1);
+// write(1, &c, 1);
 //}
 
 int test(int c, int d, int u)
@@ -48,5 +48,5 @@ int my_print_comb(void)
 
 //int main(void)
 //{
-    //my_print_comb();
+//my_print_comb();
 //}
