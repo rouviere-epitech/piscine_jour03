@@ -10,7 +10,7 @@ void my_putchar(char c);
 
 //void my_putchar(char c)
 //{
-  //  write(1, &c, 1);
+//  write(1, &c, 1);
 //}
 
 int fonction_2(int a, int b, int c, int d)
@@ -52,5 +52,5 @@ int my_print_comb2(void)
 
 //int main(void)
 //{
-  //  my_print_comb2();
+//  my_print_comb2();
 //}
